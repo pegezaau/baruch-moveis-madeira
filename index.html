@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baruch Móveis de Madeira | Móveis Rústicos em Miguel Pereira</title>
+<meta name="description" content="Baruch Móveis de Madeira em Miguel Pereira/RJ. Móveis rústicos e por encomenda, com 14 anos de tradição. Qualidade e Beleza em Madeira! Peça seu orçamento pelo WhatsApp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FBF3E4; --papel:#FFFDF8; --tinta:#2B1A0C; --suave:#6E5844;
+  --madeira:#7A3E14; --madeira-esc:#5C2E0E; --amarelo:#F5C400; --amarelo-esc:#C79A00;
+  --linha:#EFDFC8; --raio:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.12;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--madeira)}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--amarelo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:1rem;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-wpp{background:#1FA855;color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.28)}
+.btn-wpp:hover{background:#178a45}
+.btn-madeira{background:var(--madeira);color:#fff;box-shadow:0 10px 24px rgba(92,46,14,.26)}
+.btn-madeira:hover{background:var(--madeira-esc)}
+.btn-claro{background:#fff;color:var(--madeira-esc);border:2px solid var(--linha)}
+.btn-claro:hover{border-color:var(--madeira);color:var(--madeira)}
+header{position:sticky;top:0;z-index:50;background:rgba(251,243,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:46px;height:46px;border-radius:12px;flex:none;object-fit:cover}
+.brand-txt{line-height:1.15;min-width:0}
+.brand-txt strong{font-family:'Archivo',sans-serif;font-weight:900;font-size:1.18rem;letter-spacing:.02em;display:block}
+.brand-txt span{font-size:.72rem;color:var(--suave);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--madeira)}
+.hd .btn{padding:11px 20px;font-size:.92rem;flex:none}
+.menu-btn{display:none;margin-left:auto;background:#fff;border:2px solid var(--linha);border-radius:999px;padding:9px 18px;font-weight:700;font-family:inherit;cursor:pointer}
+.hero{padding:64px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:900;margin:16px 0 18px}
+.hero h1 .destaque{color:var(--madeira)}
+.hero h1 .sublinhado{box-shadow:inset 0 -0.32em 0 rgba(245,196,0,.55)}
+.hero p.lead{font-size:1.14rem;color:var(--suave);max-width:34rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}
+.provas{display:flex;flex-wrap:wrap;gap:10px}
+.prova{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.prova i{width:8px;height:8px;border-radius:50%;background:var(--amarelo-esc);flex:none}
+.hero-logo{position:relative}
+.hero-logo .moldura{border-radius:180px 180px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(92,46,14,.25);outline:3px solid rgba(245,196,0,.75);outline-offset:10px}
+.hero-logo img{width:100%;height:auto}
+.faixa{background:var(--madeira-esc);color:#fff;padding:26px 0}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:14px 44px;justify-content:center;text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem}
+.faixa span b{color:var(--amarelo)}
+section{padding:78px 0}
+.sec-head{max-width:42rem;margin-bottom:42px}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.card .num{font-family:'Archivo',sans-serif;font-weight:900;font-size:1rem;color:var(--madeira-esc);background:var(--amarelo);width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card h3{font-size:1.22rem;font-weight:800;margin-bottom:9px}
+.card p{color:var(--suave)}
+.linhas{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.linha-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.linha-card{border-radius:26px;padding:38px 34px;color:#fff;position:relative;overflow:hidden}
+.linha-card.rusticos{background:linear-gradient(150deg,#96531F,var(--madeira-esc))}
+.linha-card.encomenda{background:linear-gradient(150deg,#8A5A12,#5C3A0E)}
+.linha-card .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.linha-card h3{font-size:2rem;font-weight:900;margin-bottom:12px}
+.linha-card p{color:rgba(255,255,255,.9);max-width:26rem}
+.linha-card ul{list-style:none;margin:22px 0 28px;display:grid;gap:11px;font-weight:600}
+.linha-card li{display:flex;gap:11px;align-items:flex-start}
+.linha-card li::before{content:"✓";background:var(--amarelo);color:var(--madeira-esc);font-weight:900;width:23px;height:23px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;flex:none;margin-top:1px}
+.linha-card .btn{background:#fff;color:var(--madeira-esc)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.passo .n{font-family:'Archivo',sans-serif;font-size:2.6rem;font-weight:900;color:rgba(122,62,20,.18);line-height:1}
+.passo h3{font-size:1.18rem;font-weight:800;margin:12px 0 8px}
+.passo p{color:var(--suave)}
+.sobre{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+.sobre-logo{border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(92,46,14,.2);border:6px solid var(--creme)}
+.checklist{list-style:none;display:grid;gap:14px;margin:26px 0 32px}
+.checklist li{display:flex;gap:12px;font-weight:600;align-items:flex-start}
+.checklist li::before{content:"✓";background:#1FA855;color:#fff;font-weight:900;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.82rem;flex:none;margin-top:2px}
+.dif{background:var(--madeira);color:#fff}
+.dif .eyebrow{color:#fff}
+.dif .sec-head p{color:rgba(255,255,255,.88)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--raio);padding:26px 24px}
+.dif-item h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
+.dif-item p{color:rgba(255,255,255,.88);font-size:.96rem}
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:54px;align-items:start}
+.info-lista{display:grid;gap:20px;margin-top:30px}
+.info-item{display:flex;gap:15px;align-items:flex-start}
+.info-item .ic{width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--linha);display:flex;align-items:center;justify-content:center;font-size:1.15rem;flex:none}
+.info-item strong{display:block;font-family:'Archivo',sans-serif}
+.info-item span{color:var(--suave)}
+.info-item a{color:var(--madeira);font-weight:700}
+form{background:#fff;border:1px solid var(--linha);border-radius:26px;padding:34px 32px;box-shadow:0 24px 48px rgba(43,26,12,.08)}
+form h3{font-size:1.45rem;font-weight:800;margin-bottom:6px}
+form>p{color:var(--suave);margin-bottom:24px}
+.campo{margin-bottom:16px}
+.campo label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px}
+.campo input,.campo select,.campo textarea{width:100%;padding:13px 15px;border:2px solid var(--linha);border-radius:14px;font-family:inherit;font-size:1rem;background:var(--papel);color:var(--tinta)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--amarelo-esc)}
+.form-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;margin-top:6px}
+.cta-final{background:linear-gradient(150deg,var(--madeira),var(--madeira-esc));color:#fff;text-align:center}
+.cta-final h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;max-width:44rem;margin:0 auto 16px}
+.cta-final p{color:rgba(255,255,255,.9);max-width:36rem;margin:0 auto 32px;font-size:1.08rem}
+footer{background:#2B1A0C;color:rgba(255,255,255,.85);padding:44px 0 34px}
+.foot{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.foot .brand-txt strong{color:#fff}
+.foot .brand-txt span{color:rgba(255,255,255,.65)}
+.foot p{font-size:.92rem}
+.assinatura{text-align:center;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.88rem;color:rgba(255,255,255,.6)}
+.wpp-float{position:fixed;right:20px;bottom:20px;z-index:60;background:#1FA855;color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;box-shadow:0 14px 32px rgba(31,168,85,.4);display:inline-flex;gap:9px;align-items:center}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visivel{opacity:1;transform:none}
+.reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal-grupo.visivel>*{opacity:1;transform:none}
+.reveal-grupo.visivel>*:nth-child(2){transition-delay:90ms}
+.reveal-grupo.visivel>*:nth-child(3){transition-delay:180ms}
+.reveal-grupo.visivel>*:nth-child(4){transition-delay:270ms}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:900px){
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;gap:0;padding:10px 22px 18px;border-bottom:1px solid var(--linha)}
+  nav.aberto{display:flex}
+  nav a{padding:12px 0;border-top:1px solid var(--linha)}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  .hero-grid,.sobre-grid,.contato-grid,.linha-grid{grid-template-columns:1fr}
+  .cards3,.passos{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:44px 0 54px}
+  section{padding:56px 0}
+}
+@media (max-width:520px){
+  .dif-grid,.form-2{grid-template-columns:1fr}
+  .brand-txt strong{font-size:1.02rem}
+  .hero-ctas .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio" aria-label="Baruch Móveis de Madeira">
+      <img src="logo-baruch.svg" alt="Logo Baruch Móveis Madeiras">
+      <span class="brand-txt"><strong>Baruch</strong><span>Móveis de Madeira</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    <nav id="nav">
+      <a href="#moveis">Móveis</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">A loja</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-wpp" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20m%C3%B3vel%20r%C3%BAstico." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Móveis rústicos em Miguel Pereira/RJ</span>
+        <h1>Móvel rústico de madeira, <span class="destaque">feito para a sua casa</span> e <span class="sublinhado">para durar</span>.</h1>
+        <p class="lead">A Baruch trabalha com móveis rústicos e faz por encomenda, do jeito que você imagina e na medida do seu espaço. São 14 anos de tradição e uma casa nova inaugurada para receber você.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wpp" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20m%C3%B3vel%20r%C3%BAstico." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn btn-claro" href="#contato">Pedir orçamento</a>
+        </div>
+        <div class="provas">
+          <span class="prova"><i></i>14 anos de tradição</span>
+          <span class="prova"><i></i>Casa nova inaugurada</span>
+          <span class="prova"><i></i>Feito por encomenda</span>
+          <span class="prova"><i></i>Miguel Pereira/RJ</span>
+        </div>
+      </div>
+      <div class="hero-logo reveal">
+        <div class="moldura">
+          <img src="logo-baruch.svg" alt="Arte oficial da Baruch Móveis Madeiras, com mesa rústica de madeira e bancos">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <div class="wrap">
+      <span><b>Qualidade e Beleza</b> em Madeira!</span>
+      <span>Móveis rústicos <b>e por encomenda</b></span>
+      <span>Orçamento pelo <b>WhatsApp</b></span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Para você</span>
+        <h2>Você quer madeira de verdade, sem dor de cabeça</h2>
+        <p>Móvel rústico muda o ambiente, mas a escolha precisa ser simples. É assim que a Baruch ajuda você.</p>
+      </div>
+      <div class="cards3 reveal-grupo">
+        <div class="card">
+          <div class="num">1</div>
+          <h3>Medida que não encaixa</h3>
+          <p>O móvel pronto nem sempre cabe no seu espaço. Por encomenda, a peça nasce na medida do ambiente que você tem.</p>
+        </div>
+        <div class="card">
+          <div class="num">2</div>
+          <h3>Medo de errar no estilo</h3>
+          <p>Você mostra a referência que gostou e conversa direto com a loja pelo WhatsApp, sem intermediário e sem pressa.</p>
+        </div>
+        <div class="card">
+          <div class="num">3</div>
+          <h3>Querer algo que dure</h3>
+          <p>Madeira rústica bem feita atravessa anos de uso e continua bonita. É a tradição de 14 anos por trás de cada peça.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="linhas" id="moveis">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Móveis</span>
+        <h2>Rústico pronto ou feito para você</h2>
+        <p>Dois caminhos para ter a sua peça de madeira. Nos dois, o orçamento começa com uma conversa no WhatsApp.</p>
+      </div>
+      <div class="linha-grid reveal-grupo">
+        <div class="linha-card rusticos">
+          <span class="tag">Móveis rústicos</span>
+          <h3>Peças com alma de madeira</h3>
+          <p>Mesas, bancos e peças rústicas que transformam varanda, sala e área gourmet em lugar de reunir quem você gosta.</p>
+          <ul>
+            <li>Estilo rústico que combina com a casa</li>
+            <li>Preços publicados no Instagram da loja</li>
+            <li>Atendimento direto pelo WhatsApp</li>
+          </ul>
+          <a class="btn" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20os%20m%C3%B3veis%20r%C3%BAsticos%20da%20Baruch." target="_blank" rel="noopener">Ver pelo WhatsApp</a>
+        </div>
+        <div class="linha-card encomenda">
+          <span class="tag">Por encomenda</span>
+          <h3>Do seu jeito, na sua medida</h3>
+          <p>Você traz a ideia e as medidas do espaço, e a Baruch faz a peça por encomenda, pensada para o seu ambiente.</p>
+          <ul>
+            <li>Medidas do seu espaço</li>
+            <li>Referência do que você imagina</li>
+            <li>Orçamento organizado pelo formulário</li>
+          </ul>
+          <a class="btn" href="#contato">Montar meu orçamento</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Do primeiro oi à peça na sua casa</h2>
+        <p>Sem formulário complicado e sem espera em fila. Você fala direto com a loja.</p>
+      </div>
+      <div class="passos reveal-grupo">
+        <div class="passo">
+          <div class="n">01</div>
+          <h3>Você conta a ideia</h3>
+          <p>Chama no WhatsApp ou preenche o formulário com o tipo de móvel, as medidas e o ambiente.</p>
+        </div>
+        <div class="passo">
+          <div class="n">02</div>
+          <h3>Recebe o orçamento</h3>
+          <p>A loja conversa com você, entende o que você quer e passa o orçamento da sua peça.</p>
+        </div>
+        <div class="passo">
+          <div class="n">03</div>
+          <h3>A peça ganha forma</h3>
+          <p>Com tudo combinado, o móvel é feito com o cuidado de quem trabalha com madeira há 14 anos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-logo reveal">
+        <img src="logo-baruch.svg" alt="Arte oficial da Baruch Móveis Madeiras">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">A loja</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">14 anos de tradição e casa nova</h2>
+        <p style="color:var(--suave);font-size:1.05rem">A Baruch Móveis de Madeira nasceu do trabalho com madeira e cresceu junto com os clientes de Miguel Pereira. A casa nova foi inaugurada no dia 1º de dezembro, com o mesmo compromisso de sempre: qualidade e beleza em madeira.</p>
+        <ul class="checklist">
+          <li>Móveis rústicos e feitos por encomenda</li>
+          <li>14 anos de tradição no trabalho com madeira</li>
+          <li>Casa nova inaugurada em Miguel Pereira/RJ</li>
+          <li>Preços publicados no Instagram @baruchmoveisdemadeira</li>
+          <li>Orçamento direto pelo WhatsApp (24) 99329-3591</li>
+        </ul>
+        <a class="btn btn-madeira" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20casa%20nova%20da%20Baruch." target="_blank" rel="noopener">Falar com a Baruch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dif">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Diferenciais</span>
+        <h2>Por que pedir na Baruch</h2>
+        <p>O que você encontra quando encomenda com quem vive de madeira.</p>
+      </div>
+      <div class="dif-grid reveal-grupo">
+        <div class="dif-item">
+          <h3>Tradição de verdade</h3>
+          <p>14 anos trabalhando com madeira e com a confiança de quem já comprou e voltou.</p>
+        </div>
+        <div class="dif-item">
+          <h3>Feito por encomenda</h3>
+          <p>A peça nasce para o seu espaço, na medida e no estilo que você imagina.</p>
+        </div>
+        <div class="dif-item">
+          <h3>Preço sem surpresa</h3>
+          <p>Os preços são publicados no Instagram da loja, para você comparar com calma.</p>
+        </div>
+        <div class="dif-item">
+          <h3>Conversa direta</h3>
+          <p>Você fala com a loja pelo WhatsApp, sem intermediário e sem robô no caminho.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap reveal">
+      <h2>Sua próxima peça de madeira começa com uma conversa.</h2>
+      <p>Conta o que você imagina, passa as medidas do espaço e recebe o orçamento pelo WhatsApp.</p>
+      <a class="btn btn-wpp" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20m%C3%B3vel%20r%C3%BAstico." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap contato-grid">
+      <div class="reveal">
+        <span class="eyebrow">Contato</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">Peça seu orçamento</h2>
+        <p style="color:var(--suave);font-size:1.05rem">Preencha ao lado e a mensagem chega organizada no WhatsApp da loja, com o tipo de móvel, as medidas e o ambiente. Se preferir, chama direto.</p>
+        <div class="info-lista">
+          <div class="info-item">
+            <div class="ic">💬</div>
+            <div><strong>WhatsApp</strong><span><a href="https://wa.me/5524993293591" target="_blank" rel="noopener">(24) 99329-3591</a></span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">📍</div>
+            <div><strong>Cidade</strong><span>Miguel Pereira/RJ, casa nova inaugurada</span></div>
+          </div>
+          <div class="info-item">
+            <div class="ic">📷</div>
+            <div><strong>Instagram</strong><span><a href="https://www.instagram.com/baruchmoveisdemadeira" target="_blank" rel="noopener">@baruchmoveisdemadeira</a>, com preços publicados</span></div>
+          </div>
+        </div>
+      </div>
+      <form id="formOrcamento" class="reveal">
+        <h3>Orçamento pelo WhatsApp</h3>
+        <p>Leva menos de um minuto e já chega tudo organizado para a loja.</p>
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Como podemos te chamar?" autocomplete="name">
+        </div>
+        <div class="form-2">
+          <div class="campo">
+            <label for="tipo">Tipo de móvel</label>
+            <select id="tipo" name="tipo">
+              <option value="Mesa rústica">Mesa rústica</option>
+              <option value="Banco rústico">Banco rústico</option>
+              <option value="Conjunto mesa e bancos">Conjunto mesa e bancos</option>
+              <option value="Outro móvel rústico">Outro móvel rústico</option>
+              <option value="Ainda não sei, quero uma sugestão">Ainda não sei, quero uma sugestão</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="ambiente">Ambiente</label>
+            <select id="ambiente" name="ambiente">
+              <option value="Varanda ou área gourmet">Varanda ou área gourmet</option>
+              <option value="Sala de jantar">Sala de jantar</option>
+              <option value="Sala de estar">Sala de estar</option>
+              <option value="Quarto">Quarto</option>
+              <option value="Outro ambiente">Outro ambiente</option>
+            </select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="medidas">Medidas aproximadas</label>
+          <input id="medidas" name="medidas" type="text" placeholder="Ex.: mesa de 2,00 m por 1,00 m">
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte o que você imagina, referência que gostou, prazo, qualquer detalhe."></textarea>
+        </div>
+        <button class="btn btn-wpp" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#inicio" aria-label="Baruch Móveis de Madeira">
+        <img src="logo-baruch.svg" alt="Logo Baruch Móveis Madeiras">
+        <span class="brand-txt"><strong>Baruch</strong><span>Móveis de Madeira</span></span>
+      </a>
+      <p>Qualidade e Beleza em Madeira! Miguel Pereira/RJ</p>
+      <p><a href="https://wa.me/5524993293591" target="_blank" rel="noopener">WhatsApp (24) 99329-3591</a></p>
+    </div>
+    <p class="assinatura">Prévia criada pela Lume Sites</p>
+  </div>
+</footer>
+
+<a class="wpp-float" href="https://wa.me/5524993293591?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn');
+var nav=document.getElementById('nav');
+menuBtn.addEventListener('click',function(){nav.classList.toggle('aberto');});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('aberto');}});
+
+document.getElementById('formOrcamento').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var tipo=document.getElementById('tipo').value;
+  var ambiente=document.getElementById('ambiente').value;
+  var medidas=document.getElementById('medidas').value.trim();
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var linhas=['Olá, tudo bem? Vim pelo site e quero um orçamento.'];
+  if(nome){linhas.push('Nome: '+nome);}
+  linhas.push('Tipo de móvel: '+tipo);
+  linhas.push('Ambiente: '+ambiente);
+  if(medidas){linhas.push('Medidas aproximadas: '+medidas);}
+  if(mensagem){linhas.push('Mensagem: '+mensagem);}
+  var url='https://wa.me/5524993293591?text='+encodeURIComponent(linhas.join('\n'));
+  window.open(url,'_blank');
+});
+
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target);}
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el);});
+  setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel');});},3500);
+})();
+</script>
+</body>
+</html>
